@@ -1,6 +1,7 @@
 ## Economy
-- Growth: Slowing, Accelerating
-- Outlook: Bleak, Rosy
+- Activity: Vibrant, Sluggish
+- Growth: Accelerating, Slowing
+- Outlook: Rosy, Bleak
 
 ## Credit
 - Interest Rates: Low, High
