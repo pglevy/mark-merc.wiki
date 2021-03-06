@@ -1,26 +1,26 @@
 ## Economy
-- Activity: Vibrant, Sluggish
-- Growth: Accelerating, Slowing
-- Outlook: Rosy, Bleak
+- Activity: Sluggish, Vibrant
+- Growth: Slowing, Accelerating
+- Outlook: Bleak, Rosy
 
 ## Credit
-- Interest Rates: Low, High
-- Lending: Loose, Tight
-- Terms: Easy, Demanding
+- Interest Rates: High, Low
+- Lending: Tight, Loose
+- Terms: Demanding, Easy
 
 ## Markets
-- Capital: Abundant, Scarce
-- Trade Volume: High, Low
-- Spreads: Narrow, Wide
+- Capital: Scarce, Abundant
+- Trade Volume: Low, High
+- Spreads: Wide, Narrow
 
 ## Investors
-- Mood: Optimistic, Pessimistic
-- Behavior: Aggressive, Cautious
-- Buyers: Eager, Uninterested
-- Owners: Holding, Exiting
+- Mood: Pessimistic, Optimistic
+- Behavior: Cautious, Aggressive
+- Buyers: Uninterested, Eager
+- Owners: Exiting, Holding
 
 ## Performance
-- Recent Returns: Strong, Weak
-- Prices: High, Low
-- Prospective Returns: Low, High
-- Risk: High, Low
+- Recent Returns: Weak, Strong
+- Prices: Low, High
+- Prospective Returns: High, Low
+- Risk: Low, High
